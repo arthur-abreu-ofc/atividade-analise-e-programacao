@@ -1,41 +1,66 @@
-* {
-      box-sizing: border-box;
-    }
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
 
-    body {
-      min-height: 100vh;
-      margin: 0;
-      display: grid;
-      place-items: center;
-      font-family: Arial, sans-serif;
-      background: #eef2ff;
-    }
+.container {
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  width: 320px;
+}
 
-    .container {
-      display: flex;
-      max-width: 400px;
-      margin: 0 auto;
-      gap: 12px;
-      padding: 24px;
-      background: rgba(255, 255, 255, 0.8);
-      border-radius: 12px;
-      box-shadow: 0 12px 35px rgba(40, 35, 80, 0.14);
-      backdrop-filter: blur(12px);
-    }
+h1 {
+  text-align:center;
+  
+}
 
-    h1 {
-        color: #2b6cb0;
-        text-align: center;
-    }
+label {
+  display: block;
+  margin-top: 14px;
+  font-weight: bold;
+}
 
-    input {
-        width: 100%;
-        padding: 8px;
-        box-sizing: border-box;
-    }
+input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  box-sizing: border-box;
+}
 
-    #resultado {
-        font-size: 18px;
-        font-weight: bold;
-        text-align: center;
-    }
+button {
+  margin-top: 20px;
+  padding: 12px;
+  width: 100%;
+  background-color: #2b6cb0;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
+#resultado {
+  margin-top: 16px;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
+}
+.Aprovado {
+  color: green;
+}
+.Recuperação {
+  color: rgb(255, 208, 0);
+}
+
+.Reprovado {
+  color: red;
+}
+
+.erro {
+  color: rgb(55, 0, 255);
+}
